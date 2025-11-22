@@ -1,13 +1,7 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package tennis.exceptions;
 
-/**
- *
- * @author kwabe
- */
-public class InvalidPlayerException {
-    
+public class InvalidPlayerException extends TennisException {
+    public InvalidPlayerException(String message) {
+        super("Invalid player: " + message);
+    }
 }
